@@ -1,4 +1,7 @@
-Welcome to the io.jrevolt.launcher wiki!
+# Introduction
+
+
+# Installation
 
 `
 curl -sL https://goo.gl/CBJ4yG | bash
