@@ -2,7 +2,7 @@
 # Installation
 
 `
-curl -sL https://goo.gl/R6tmUA | bash
+curl -sL https://goo.gl/yy2UxF | bash
 `
 
 
