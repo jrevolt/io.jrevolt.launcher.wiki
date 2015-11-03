@@ -7,6 +7,6 @@ For information on how to use this tool, see [Getting Started](Getting Started).
 
 For download and installation instructions, follow [Installation](Installation).
 
-Detailed reference is available on [Reference](Reference) page.
+Detailed documentation is (or will be) available on [Reference](Reference) page.
 
 
