@@ -11,6 +11,13 @@ To install specific version:
 curl -sL https://goo.gl/yy2UxF | bash -ls install <version>
 `
 
+or
+
+`
+~/.jrevolt/update.sh install <version>
+`
+
+
 
 
 
