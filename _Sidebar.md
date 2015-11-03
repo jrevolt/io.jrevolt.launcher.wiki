@@ -3,3 +3,4 @@
 3. [Getting Started](Getting Started)
 4. [Reference](Reference)
 5. [Installation](Installation)
+6. [F.A.Q.](F.A.Q.)
