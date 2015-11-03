@@ -8,3 +8,14 @@ Tired of complicated and resource consuming distribution of the new version of c
 
 Tired of re-inventing plugin architectures, distribution and update models? Why not using embedded maven integration of the repository-enabled launcher to dynamically download plugin dependencies and configure sandboxed plugin classloader with minimal effort?
 
+# Intended Usage
+
+Deployment site hosts maven repository (e.g. Sonatype Nexus) as a central distribution source.
+All artifacts, hosted or third-party, are provided by this service.
+CI server (Jenkins, TeamCity, Bamboo) build and deploy artifacts into this central repository.
+JRevolt Launcher is configured to resolve all artifact references against this repository.
+Launcher uses system-wide configuration and user-specific cache.
+
+Then above described scenario is typical, but not the only option.
+
+TODO
