@@ -1,5 +1,5 @@
 
-See [Installation](../Installation) for recommended download, installation and update method.
+See [Installation](Installation) for recommended download, installation and update method.
 
 Sources are here on [GitHub/master](https://github.com/jrevolt/io.jrevolt.launcher/tree/master).
 
