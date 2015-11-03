@@ -6,5 +6,5 @@ Tired of changing single line of code, effectively modifying single 25K module, 
 
 Tired of complicated and resource consuming distribution of the new version of client application across hundreds of client machines? Why not performing fast configurable auto-update check on application startup, downloading available updates before launching the app? 
 
-Tired of re-inventing plugin architectures, distribution and update models? Why not using embedded maven integration of the repository-enabled launcher to dynamically download plugin dependencies and configure sandboxed plugin classloader for free?
+Tired of re-inventing plugin architectures, distribution and update models? Why not using embedded maven integration of the repository-enabled launcher to dynamically download plugin dependencies and configure sandboxed plugin classloader with minimal effort?
 
