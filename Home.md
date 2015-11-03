@@ -5,6 +5,8 @@ For detailed introduction, see [About](About).
 
 For information on how to use this tool, see [Getting Started](Getting Started).
 
-For download and installation instructions, follow [Installation](Installation)
+For download and installation instructions, follow [Installation](Installation).
+
+Detailed reference is available on [Reference](Reference) page.
 
 
