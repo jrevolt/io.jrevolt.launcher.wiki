@@ -1,1 +1,1 @@
-[![Analytics](https://ga-beacon.appspot.com/UA-69685002-1/io.jrevolt.launcher/Home)](https://github.com/jrevolt/io.jrevolt.launcher)
+[![Analytics](https://ga-beacon.appspot.com/UA-69685002-1/jrevolt/io.jrevolt.launcher)](https://github.com/jrevolt/io.jrevolt.launcher)
