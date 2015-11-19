@@ -7,17 +7,17 @@
 # Install
 
 `
-curl -sL https://goo.gl/yy2UxF | bash 
+$ curl -sL https://goo.gl/yy2UxF | bash 
 `
 
 To install specific version:
 
 `
-curl -sL https://goo.gl/yy2UxF | bash -ls install <version>
+$ curl -sL https://goo.gl/yy2UxF | bash -ls install <version>
 `
 
 or
 
 `
-~/.jrevolt/update.sh install <version>
+$ ~/.jrevolt/update.sh install <version>
 `
