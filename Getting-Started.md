@@ -1,6 +1,6 @@
 # Install
 
-Follow [Installation](../Installation).
+Follow [Installation](Installation).
 
 # First run
 
