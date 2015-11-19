@@ -1,6 +1,6 @@
 1. [Home](Home)
 2. [About](About)
-3. [Installation](Installation)
-4. [Getting Started](Getting Started)
+3. [Getting Started](Getting Started)
+4. [Installation](Installation)
 5. [Reference](Reference)
 6. [FAQ](FAQ)
