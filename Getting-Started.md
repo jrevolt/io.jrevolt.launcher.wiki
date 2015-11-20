@@ -128,7 +128,10 @@ Output:
 [DBG] - jrevolt.launcher.retries         : 3
 ```
 
-# Running First App
-
-TODO
+TODO:
+ - run simple app (springboot+jrevolt)
+ - run legacy app (executable springboot app)
+ - configuring repositories
+ - using vault for repository passwords
+ - ...
 
